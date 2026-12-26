@@ -72,3 +72,9 @@ Spend your money between nights:
 There are 32 to collect, from the story, from Normal and Hard Mode, and from the special guests you meet.
 
 </details>
+
+<br>
+
+<a href="https://github.com/Fresh-xy"><img src="assets/void-jungle.svg" width="100%" alt="Void Jungle, upcoming project. A black cat sits on a fallen log in a jungle. Rain starts, the cat runs away, and in a flash of lightning tall cats are looking out from behind the trees."></a>
+
+You are a hunter. You take a job deep in a jungle that isn't on any map. Catch animals, sell them at the little shop, come back tomorrow. At first it's only deer, snakes and birds. Then the animals start to look wrong, and the jungle doesn't stay the way you left it. After a while, you're not sure who is hunting who.
