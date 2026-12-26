@@ -14,6 +14,9 @@ And you start to wonder what lies beneath this shop.
 
 <br clear="right">
 
+<details>
+<summary><b>See more</b></summary>
+
 ### Inside the shop
 
 <img src="assets/screenshots/dining-room.jpg" width="100%" alt="In-game screenshot: the empty dining room at night, with lanterns on the tables and a red OPEN sign in the window">
@@ -67,3 +70,5 @@ Spend your money between nights:
 ### Achievements
 
 There are 32 to collect: 7 in the story, 7 in Normal and Hard Mode, and one for each of the 18 special guests.
+
+</details>
