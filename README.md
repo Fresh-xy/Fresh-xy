@@ -1,6 +1,9 @@
 <a href="https://github.com/Fresh-xy"><img src="assets/cycling-banner.svg" width="100%" alt="But I don't know how to cycle! A crying cartoon character pedals a bike over bumpy hills."></a>
 
-<a href="https://github.com/Fresh-xy"><img src="assets/who-are-we-serving.svg" width="100%" alt="Who Are We Serving? The burger restaurant from the game at night. The power goes out, lightning lights the windows, and someone is standing at the door."></a>
+<details>
+<summary><picture><img src="assets/who-are-we-serving.svg" width="97%" alt="Who Are We Serving? The burger restaurant from the game at night. Click to see more."></picture></summary>
+
+<br>
 
 <a href="https://github.com/Fresh-xy"><img src="assets/peeking-burger.svg" width="260" align="right" alt="A burger. The top bun lifts and two eyes look out."></a>
 
@@ -13,9 +16,6 @@ And you start to wonder what lies beneath this shop.
 *A first-person horror game, made with Godot and AI. Coming to Windows first, Android later.*
 
 <br clear="right">
-
-<details>
-<summary><b>See more</b></summary>
 
 ### Inside the shop
 
@@ -71,10 +71,15 @@ Spend your money between nights:
 
 There are 32 to collect, from the story, from Normal and Hard Mode, and from the special guests you meet.
 
+<br>
+
 </details>
+
+<details>
+<summary><picture><img src="assets/void-jungle.svg" width="97%" alt="Void Jungle, upcoming project. A black cat sits on a fallen log in a jungle. Click to see more."></picture></summary>
 
 <br>
 
-<a href="https://github.com/Fresh-xy"><img src="assets/void-jungle.svg" width="100%" alt="Void Jungle, upcoming project. A black cat sits on a fallen log in a jungle. Rain starts, the cat runs away, and in a flash of lightning tall cats are looking out from behind the trees."></a>
-
 You are a hunter. You take a job deep in a jungle that isn't on any map. Catch animals, sell them at the little shop, come back tomorrow. At first it's only deer, snakes and birds. Then the animals start to look wrong, and the jungle doesn't stay the way you left it. After a while, you're not sure who is hunting who.
+
+</details>
