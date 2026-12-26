@@ -1,8 +1,8 @@
-<img src="assets/cycling-banner.svg" width="100%" alt="But I don't know how to cycle! A crying cartoon character pedals a bike over bumpy hills.">
+<a href="https://github.com/Fresh-xy"><img src="assets/cycling-banner.svg" width="100%" alt="But I don't know how to cycle! A crying cartoon character pedals a bike over bumpy hills."></a>
 
-<img src="assets/who-are-we-serving.svg" width="100%" alt="Who Are We Serving? The burger restaurant from the game at night. The power goes out, lightning lights the windows, and someone is standing at the door.">
+<a href="https://github.com/Fresh-xy"><img src="assets/who-are-we-serving.svg" width="100%" alt="Who Are We Serving? The burger restaurant from the game at night. The power goes out, lightning lights the windows, and someone is standing at the door."></a>
 
-<img src="assets/peeking-burger.svg" width="260" align="right" alt="A burger. The top bun lifts and two eyes look out.">
+<a href="https://github.com/Fresh-xy"><img src="assets/peeking-burger.svg" width="260" align="right" alt="A burger. The top bun lifts and two eyes look out."></a>
 
 ### You cook burgers. You sell them to people. Simple.
 
