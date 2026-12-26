@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/Fresh-xy"><img src="assets/cycling-banner.svg" width="95%" alt="But I don't know how to cycle! A crying cartoon character pedals a bike over bumpy hills."></a></p>
+<p align="center"><a href="https://github.com/Fresh-xy"><img src="assets/time-flies.svg" width="95%" alt="Fresh at his computer while days rush past the window. He writes code, plays Void Jungle and serves a burger to a customer inside the screen, and the plants beside him grow to the ceiling."></a></p>
 
 <details>
 <summary><picture><img src="assets/who-are-we-serving-look.svg" width="95%" alt="Who Are We Serving? The burger restaurant from the game at night. Click to take a look."></picture></summary>
