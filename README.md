@@ -13,3 +13,9 @@ And you start to wonder what lies beneath this shop.
 *A first-person horror game, made with Godot and AI. Coming to Windows first, Android later.*
 
 <br clear="right">
+
+### Inside the shop
+
+<img src="assets/screenshots/dining-room.jpg" width="100%" alt="In-game screenshot: the empty dining room at night, with lanterns on the tables and a red OPEN sign in the window">
+
+<img src="assets/screenshots/burger.jpg" width="49%" alt="In-game screenshot: a finished burger on the counter"> <img src="assets/screenshots/kitchen.jpg" width="49%" alt="In-game screenshot: the kitchen, with patties steaming on the grill">
