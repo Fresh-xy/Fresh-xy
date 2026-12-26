@@ -6,7 +6,7 @@ I write creepy stories and turn them into games with the help of AI. I'm also a 
 
 ### Who Are We Serving?
 
-<img src="assets/burger-shop.svg" width="100%" alt="A burger shop at night with customers sitting in the window.">
+<img src="assets/who-are-we-serving.svg" width="100%" alt="The burger restaurant from the game at night. The power goes out, lightning lights the windows, and someone is standing at the door.">
 
 <img src="assets/order.svg" width="220" align="right" alt="An order ticket that starts with a cheeseburger and ends with a finger">
 
