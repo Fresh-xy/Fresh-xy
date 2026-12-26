@@ -39,9 +39,9 @@ By night you are the new cook: you grill, you serve, you smile. But you're reall
 
 ### The special guests
 
-Eighteen of them, and none of them are normal. A Rat King who expects you to bow. A Bride who thinks you're the one. A Cow looking for her son. A Dentist who smiles too much.
+Some customers are not like the others. They act a little awkward. They say things that don't sound right. And the burgers they ask for are even stranger.
 
-They pay three times the price. They also ask for things that aren't on the menu.
+Serve them, listen to them, and find out who they really are.
 
 ### Three modes
 
@@ -69,6 +69,6 @@ Spend your money between nights:
 
 ### Achievements
 
-There are 32 to collect: 7 in the story, 7 in Normal and Hard Mode, and one for each of the 18 special guests.
+There are 32 to collect, from the story, from Normal and Hard Mode, and from the special guests you meet.
 
 </details>
