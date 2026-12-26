@@ -2,7 +2,7 @@
 
 ## Hi, I'm Fresh
 
-I make games, mostly the kind where something feels off. I'm also a computer science and engineering student at the University of Asia Pacific.
+I write creepy stories and turn them into games with the help of AI. I'm also a computer science and engineering student.
 
 ### Who Are We Serving?
 
@@ -12,7 +12,7 @@ I make games, mostly the kind where something feels off. I'm also a computer sci
 
 A first-person horror game set in a burger shop. You work seven nights, take the orders and cook what people ask for. The first few orders are normal.
 
-- **Engine:** Godot
+- **Made with:** Godot and AI
 - **Platform:** Windows first, Android planned
 - **Status:** getting the final version ready for release
 
@@ -22,6 +22,10 @@ A first-person horror game set in a burger shop. You work seven nights, take the
 
 ### What I work with
 
-Godot for games. C, C++ and Java for university.
+Godot and AI for games. C, C++ and Java for my studies.
+
+### Outside of games
+
+Anime, houseplants, and fish tanks that look like tiny jungles.
 
 <br clear="right">
