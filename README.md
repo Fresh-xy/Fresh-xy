@@ -5,7 +5,7 @@
 
 <br>
 
-<picture><img src="assets/trailer.webp" width="100%" alt="Game trailer: a man walks to Burger House at night, cooks and serves burgers, and then the strange customers arrive."></picture>
+<picture><img src="assets/trailer-hd.webp" width="100%" alt="Game trailer: a man walks to Burger House at night, cooks and serves burgers, and then the strange customers arrive."></picture>
 
 <br>
 
