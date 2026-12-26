@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/Fresh-xy"><img src="assets/cycling-banner.svg" width="95%" alt="But I don't know how to cycle! A crying cartoon character pedals a bike over bumpy hills."></a></p>
 
 <details>
-<summary><picture><img src="assets/who-are-we-serving.svg" width="95%" alt="Who Are We Serving? The burger restaurant from the game at night. Click to see more."></picture></summary>
+<summary><picture><img src="assets/who-are-we-serving.svg" width="95%" alt="Who Are We Serving? The burger restaurant from the game at night. Click to go deeper."></picture></summary>
 
 <br>
 
@@ -76,7 +76,7 @@ There are 32 to collect, from the story, from Normal and Hard Mode, and from the
 </details>
 
 <details>
-<summary><picture><img src="assets/void-jungle.svg" width="95%" alt="Void Jungle, upcoming project. A black cat sits on a fallen log in a jungle. Click to see more."></picture></summary>
+<summary><picture><img src="assets/void-jungle.svg" width="95%" alt="Void Jungle, upcoming project. A black cat sits on a fallen log in a jungle. Click to go deeper."></picture></summary>
 
 <br>
 
