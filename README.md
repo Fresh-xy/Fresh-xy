@@ -5,6 +5,10 @@
 
 <br>
 
+<picture><img src="assets/trailer.webp" width="100%" alt="Game trailer: a man walks to Burger House at night, cooks and serves burgers, and then the strange customers arrive."></picture>
+
+<br>
+
 <a href="https://github.com/Fresh-xy"><img src="assets/peeking-burger.svg" width="260" align="right" alt="A burger. The top bun lifts and two eyes look out."></a>
 
 ### You cook burgers. You sell them to people. Simple.
