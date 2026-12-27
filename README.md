@@ -5,21 +5,6 @@
 
 <br>
 
-<table>
-<tr>
-<td width="33%"><video src="https://github.com/user-attachments/assets/0c942546-65de-41ed-80a2-f90f2ef2788c" controls width="100%"></video></td>
-<td width="33%"><picture><img src="assets/screenshots/guest-tall-1.jpg" width="100%" alt="A guest at the counter: a rat with a gold crown and a fur collar"></picture></td>
-<td width="33%"><picture><img src="assets/screenshots/guest-tall-2.jpg" width="100%" alt="A guest at the counter: a bald man in a white coat with a smile that is far too wide"></picture></td>
-</tr>
-<tr>
-<td width="33%"><picture><img src="assets/screenshots/guest-2.jpg" width="100%" alt="A guest at the counter: a clown holding a red balloon"></picture></td>
-<td width="33%"><picture><img src="assets/screenshots/golden-burger.jpg" width="100%" alt="A burger made of gold on the wooden board"></picture></td>
-<td width="33%"><picture><img src="assets/screenshots/staff-only.jpg" width="100%" alt="A flashlight shows a metal door marked Staff Only"></picture></td>
-</tr>
-</table>
-
-<br>
-
 <a href="https://github.com/Fresh-xy"><img src="assets/peeking-burger.svg" width="260" align="right" alt="A burger. The top bun lifts and two eyes look out."></a>
 
 ### You cook burgers. You sell them to people. Simple.
@@ -34,10 +19,18 @@ And you start to wonder what lies beneath this shop.
 
 ### Inside the shop
 
-<img src="assets/screenshots/dining-room.jpg" width="100%" alt="In-game screenshot: the empty dining room at night, with lanterns on the tables and a red OPEN sign in the window">
-
-<img src="assets/screenshots/burger.jpg" width="49%" alt="In-game screenshot: a finished burger on the counter"> <img src="assets/screenshots/kitchen.jpg" width="49%" alt="In-game screenshot: the kitchen, with patties steaming on the grill">
-
+<table>
+<tr>
+<td width="33%"><video src="https://github.com/user-attachments/assets/0c942546-65de-41ed-80a2-f90f2ef2788c" controls width="100%"></video></td>
+<td width="33%"><picture><img src="assets/screenshots/guest-tall-1.jpg" width="100%" alt="A guest at the counter: a rat with a gold crown and a fur collar"></picture></td>
+<td width="33%"><picture><img src="assets/screenshots/guest-tall-2.jpg" width="100%" alt="A guest at the counter: a bald man in a white coat with a smile that is far too wide"></picture></td>
+</tr>
+<tr>
+<td width="33%"><picture><img src="assets/screenshots/guest-2.jpg" width="100%" alt="A guest at the counter: a clown holding a red balloon"></picture></td>
+<td width="33%"><picture><img src="assets/screenshots/golden-burger.jpg" width="100%" alt="A burger made of gold on the wooden board"></picture></td>
+<td width="33%"><picture><img src="assets/screenshots/staff-only.jpg" width="100%" alt="A flashlight shows a metal door marked Staff Only"></picture></td>
+</tr>
+</table>
 
 ### The story
 
