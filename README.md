@@ -21,12 +21,12 @@ And you start to wonder what lies beneath this shop.
 
 <table>
 <tr>
-<td width="33%"><video src="https://github.com/user-attachments/assets/0c942546-65de-41ed-80a2-f90f2ef2788c" controls width="100%"></video></td>
-<td width="33%"><picture><img src="assets/screenshots/guest-tall-1.jpg" width="100%" alt="A guest at the counter: a rat with a gold crown and a fur collar"></picture></td>
-<td width="33%"><picture><img src="assets/screenshots/guest-tall-2.jpg" width="100%" alt="A guest at the counter: a bald man in a white coat with a smile that is far too wide"></picture></td>
+<td width="33%"><a href="https://github.com/user-attachments/assets/0c942546-65de-41ed-80a2-f90f2ef2788c"><img src="assets/trailer-window.webp" width="100%" alt="The game trailer. Click to watch it with sound."></a></td>
+<td width="33%"><picture><img src="assets/screenshots/guest-1.jpg" width="100%" alt="A guest at the counter: a rat with a gold crown and a fur collar"></picture></td>
+<td width="33%"><picture><img src="assets/screenshots/guest-2.jpg" width="100%" alt="A guest at the counter: a clown holding a red balloon"></picture></td>
 </tr>
 <tr>
-<td width="33%"><picture><img src="assets/screenshots/guest-2.jpg" width="100%" alt="A guest at the counter: a clown holding a red balloon"></picture></td>
+<td width="33%"><picture><img src="assets/screenshots/guest-3b.jpg" width="100%" alt="A guest at the counter: a bald man in a white coat with a smile that is far too wide"></picture></td>
 <td width="33%"><picture><img src="assets/screenshots/golden-burger.jpg" width="100%" alt="A burger made of gold on the wooden board"></picture></td>
 <td width="33%"><picture><img src="assets/screenshots/staff-only.jpg" width="100%" alt="A flashlight shows a metal door marked Staff Only"></picture></td>
 </tr>
