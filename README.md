@@ -105,7 +105,7 @@ You are a hunter. You take a job deep in a jungle that isn't on any map. Catch a
 
 It starts with the smallest thing we know and keeps pulling back until the whole universe fits on one screen.
 
-*A 3-minute animated video, made with AI.*
+*A 3-minute animated video.*
 
 **[Watch it on Facebook](https://www.facebook.com/reel/1186194294000377/)**
 
