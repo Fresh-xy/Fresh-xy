@@ -1,5 +1,7 @@
 <p align="center"><a href="https://github.com/Fresh-xy"><img src="assets/time-flies-betta.svg" width="95%" alt="Fresh at his computer while days rush past the window. He writes code, plays Void Jungle and serves a burger to a customer inside the screen, a red betta swims in a bowl on the desk, and the plants beside him grow to the ceiling."></a></p>
 
+<br>
+
 <details>
 <summary><picture><img src="assets/who-are-we-serving-look.svg" width="95%" alt="Who Are We Serving? The burger restaurant from the game at night. Click to take a look."></picture></summary>
 
@@ -83,6 +85,8 @@ There are 32 to collect, from the story, from Normal and Hard Mode, and from the
 
 </details>
 
+<br>
+
 <details>
 <summary><picture><img src="assets/void-jungle-look.svg" width="95%" alt="Void Jungle, upcoming project. A black cat sits on a fallen log in a jungle. Click to take a look."></picture></summary>
 
@@ -91,6 +95,8 @@ There are 32 to collect, from the story, from Normal and Hard Mode, and from the
 You are a hunter. You take a job deep in a jungle that isn't on any map. Catch animals, sell them at the little shop, come back tomorrow. At first it's only deer, snakes and birds. Then the animals start to look wrong, and the jungle doesn't stay the way you left it. After a while, you're not sure who is hunting who.
 
 </details>
+
+<br>
 
 <details>
 <summary><picture><img src="assets/universe-space.svg" width="95%" alt="I Left the Universe. Deep space, where the Earth, then the Sun, then the galaxy shrink away to a dot. Click to take a look."></picture></summary>
