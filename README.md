@@ -91,3 +91,30 @@ There are 32 to collect, from the story, from Normal and Hard Mode, and from the
 You are a hunter. You take a job deep in a jungle that isn't on any map. Catch animals, sell them at the little shop, come back tomorrow. At first it's only deer, snakes and birds. Then the animals start to look wrong, and the jungle doesn't stay the way you left it. After a while, you're not sure who is hunting who.
 
 </details>
+
+<details>
+<summary><picture><img src="assets/i-left-the-universe.svg" width="95%" alt="I Left the Universe. A boy in headphones and a glass helmet flies away on a yellow paper plane while the Earth, the Sun and the galaxy shrink behind him. Click to take a look."></picture></summary>
+
+<br>
+
+<table>
+<tr>
+<td width="34%">
+
+**One endless zoom out.**
+
+It starts with the smallest thing we know and keeps pulling back until the whole universe fits on one screen.
+
+*A 3-minute animated video, made with AI.*
+
+**[Watch it on Facebook](https://www.facebook.com/reel/1186194294000377/)**
+
+</td>
+<td width="33%"><a href="https://www.facebook.com/reel/1186194294000377/"><img src="assets/screenshots/universe-you.jpg" width="100%" alt="You, about 1.65 meters. A traveller with a backpack and an orange scarf looks out over purple mountains."></a></td>
+<td width="33%"><a href="https://www.facebook.com/reel/1186194294000377/"><img src="assets/screenshots/universe-milky-way.jpg" width="100%" alt="The Milky Way, about 100,000 light-years wide."></a></td>
+</tr>
+</table>
+
+<br>
+
+</details>
