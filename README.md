@@ -93,7 +93,7 @@ You are a hunter. You take a job deep in a jungle that isn't on any map. Catch a
 </details>
 
 <details>
-<summary><picture><img src="assets/i-left-the-universe.svg" width="95%" alt="I Left the Universe. A boy in headphones and a glass helmet flies away on a yellow paper plane while the Earth, the Sun and the galaxy shrink behind him. Click to take a look."></picture></summary>
+<summary><picture><img src="assets/universe-space.svg" width="95%" alt="I Left the Universe. Deep space, where the Earth, then the Sun, then the galaxy shrink away to a dot. Click to take a look."></picture></summary>
 
 <br>
 
