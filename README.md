@@ -124,3 +124,61 @@ It starts with the smallest thing we know and keeps pulling back until the whole
 <br>
 
 </details>
+
+<br>
+
+<details>
+<summary><picture><img src="assets/what-if-sunlight.svg" width="95%" alt="What If the Sunlight Stopped? The Sun goes out beside the Earth, city lights shine in the dark, then the planet freezes over. Click to take a look."></picture></summary>
+
+<br>
+
+<table>
+<tr>
+<td width="34%">
+
+**Tomorrow, the light doesn't come.**
+
+One day, one week, one year. See how long the Earth can hold on.
+
+*A 3-minute animated video.*
+
+**[Watch it on Facebook](https://www.facebook.com/reel/1546777197318003/)**
+
+</td>
+<td width="33%"><a href="https://www.facebook.com/reel/1546777197318003/"><img src="assets/screenshots/sun-dinosaurs.jpg" width="100%" alt="Three long-necked dinosaurs walk past purple mountains at sunset."></a></td>
+<td width="33%"><a href="https://www.facebook.com/reel/1546777197318003/"><img src="assets/screenshots/sun-frozen.jpg" width="100%" alt="A frozen land under a sky full of stars, with a thermometer near minus 200 degrees Celsius."></a></td>
+</tr>
+</table>
+
+<br>
+
+</details>
+
+<br>
+
+<details>
+<summary><picture><img src="assets/what-if-moon.svg" width="95%" alt="What If the Moon Disappeared? A full Moon over the night sea fades away and the Milky Way appears. Click to take a look."></picture></summary>
+
+<br>
+
+<table>
+<tr>
+<td width="34%">
+
+**One night, it's just gone.**
+
+Darker nights, weaker seas, and an Earth that slowly starts to lean.
+
+*A 2-minute animated video.*
+
+**[Watch it on Facebook](https://www.facebook.com/reel/1445105720845117/)**
+
+</td>
+<td width="33%"><a href="https://www.facebook.com/reel/1445105720845117/"><img src="assets/screenshots/moon-lion.jpg" width="100%" alt="A lion in the dark savanna turns to look, its eyes shining."></a></td>
+<td width="33%"><a href="https://www.facebook.com/reel/1445105720845117/"><img src="assets/screenshots/moon-shore.jpg" width="100%" alt="Crabs and a starfish on the sea floor, below the waterline."></a></td>
+</tr>
+</table>
+
+<br>
+
+</details>
