@@ -103,23 +103,7 @@ You are a hunter. You take a job deep in a jungle that isn't on any map. Catch a
 
 <br>
 
-<table>
-<tr>
-<td width="34%">
-
-**One endless zoom out.**
-
-It starts with the smallest thing we know and keeps pulling back until the whole universe fits on one screen.
-
-*A 3-minute animated video.*
-
-**[Watch it on Facebook](https://www.facebook.com/reel/1186194294000377/)**
-
-</td>
-<td width="33%"><a href="https://www.facebook.com/reel/1186194294000377/"><img src="assets/screenshots/universe-you.jpg" width="100%" alt="You, about 1.65 meters. A traveller with a backpack and an orange scarf looks out over purple mountains."></a></td>
-<td width="33%"><a href="https://www.facebook.com/reel/1186194294000377/"><img src="assets/screenshots/universe-milky-way.jpg" width="100%" alt="The Milky Way, about 100,000 light-years wide."></a></td>
-</tr>
-</table>
+What if you could leave the universe? Watch the full video on **[Facebook](https://www.facebook.com/reel/1186194294000377/)**.
 
 <br>
 
@@ -132,23 +116,7 @@ It starts with the smallest thing we know and keeps pulling back until the whole
 
 <br>
 
-<table>
-<tr>
-<td width="34%">
-
-**Tomorrow, the light doesn't come.**
-
-One day, one week, one year. See how long the Earth can hold on.
-
-*A 3-minute animated video.*
-
-**[Watch it on Facebook](https://www.facebook.com/reel/1546777197318003/)**
-
-</td>
-<td width="33%"><a href="https://www.facebook.com/reel/1546777197318003/"><img src="assets/screenshots/sun-dinosaurs.jpg" width="100%" alt="Three long-necked dinosaurs walk past purple mountains at sunset."></a></td>
-<td width="33%"><a href="https://www.facebook.com/reel/1546777197318003/"><img src="assets/screenshots/sun-frozen.jpg" width="100%" alt="A frozen land under a sky full of stars, with a thermometer near minus 200 degrees Celsius."></a></td>
-</tr>
-</table>
+What if the sunlight stopped tomorrow? Watch the full video on **[Facebook](https://www.facebook.com/reel/1546777197318003/)**.
 
 <br>
 
@@ -161,23 +129,7 @@ One day, one week, one year. See how long the Earth can hold on.
 
 <br>
 
-<table>
-<tr>
-<td width="34%">
-
-**One night, it's just gone.**
-
-Darker nights, weaker seas, and an Earth that slowly starts to lean.
-
-*A 2-minute animated video.*
-
-**[Watch it on Facebook](https://www.facebook.com/reel/1445105720845117/)**
-
-</td>
-<td width="33%"><a href="https://www.facebook.com/reel/1445105720845117/"><img src="assets/screenshots/moon-lion.jpg" width="100%" alt="A lion in the dark savanna turns to look, its eyes shining."></a></td>
-<td width="33%"><a href="https://www.facebook.com/reel/1445105720845117/"><img src="assets/screenshots/moon-shore.jpg" width="100%" alt="Crabs and a starfish on the sea floor, below the waterline."></a></td>
-</tr>
-</table>
+What if the Moon disappeared tonight? Watch the full video on **[Facebook](https://www.facebook.com/reel/1445105720845117/)**.
 
 <br>
 
