@@ -99,6 +99,19 @@ You are a hunter. You take a job deep in a jungle that isn't on any map. Catch a
 <br>
 
 <details>
+<summary><picture><img src="assets/about-2027.svg" width="95%" alt="Everyone Is Talking About 2027. A huge craft hovers over a city by the river at night, then it is gone and fireworks fill the sky. Click to take a look."></picture></summary>
+
+<br>
+
+Is something really coming in 2027? Watch the full video on **[Facebook](https://www.facebook.com/reel/1033164229387784/)**.
+
+<br>
+
+</details>
+
+<br>
+
+<details>
 <summary><picture><img src="assets/universe-space.svg" width="95%" alt="I Left the Universe. Deep space, where the Earth, then the Sun, then the galaxy shrink away to a dot. Click to take a look."></picture></summary>
 
 <br>
