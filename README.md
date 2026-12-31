@@ -99,76 +99,24 @@ You are a hunter. You take a job deep in a jungle that isn't on any map. Catch a
 <br>
 
 <details>
-<summary><picture><img src="assets/six-things-2027.svg" width="95%" alt="Six Things Coming in 2027. Six tall stones, numbered one to six, fall one after another, each pushing the next. Click to take a look."></picture></summary>
+<summary><picture><img src="assets/video-gallery.svg" width="95%" alt="Video Gallery. Six framed windows on a wall, each one showing a different video. Click to take a look."></picture></summary>
 
 <br>
 
-Six things are coming in 2027, and each one pushes the next. Watch the full video on **[Facebook](https://www.facebook.com/reel/1892275838478202/)**.
-
-<br>
-
-</details>
-
-<br>
-
-<details>
-<summary><picture><img src="assets/neglected-fish.svg" width="95%" alt="The Most Neglected Fish. A betta swims free with its wide red fins, then the same fish hangs in a small plastic bag. Click to take a look."></picture></summary>
-
-<br>
-
-What is the most neglected fish in the world? Watch the full video on **[Facebook](https://www.facebook.com/reel/1711712207316358/)**.
-
-<br>
-
-</details>
-
-<br>
-
-<details>
-<summary><picture><img src="assets/about-2027.svg" width="95%" alt="Everyone Is Talking About 2027. A huge craft hovers over a city by the river at night, then it is gone and fireworks fill the sky. Click to take a look."></picture></summary>
-
-<br>
-
-Is something really coming in 2027? Watch the full video on **[Facebook](https://www.facebook.com/reel/1033164229387784/)**.
-
-<br>
-
-</details>
-
-<br>
-
-<details>
-<summary><picture><img src="assets/universe-space.svg" width="95%" alt="I Left the Universe. Deep space, where the Earth, then the Sun, then the galaxy shrink away to a dot. Click to take a look."></picture></summary>
-
-<br>
-
-What if you could leave the universe? Watch the full video on **[Facebook](https://www.facebook.com/reel/1186194294000377/)**.
-
-<br>
-
-</details>
-
-<br>
-
-<details>
-<summary><picture><img src="assets/what-if-sunlight.svg" width="95%" alt="What If the Sunlight Stopped? The Sun goes out beside the Earth, city lights shine in the dark, then the planet freezes over. Click to take a look."></picture></summary>
-
-<br>
-
-What if the sunlight stopped tomorrow? Watch the full video on **[Facebook](https://www.facebook.com/reel/1546777197318003/)**.
-
-<br>
-
-</details>
-
-<br>
-
-<details>
-<summary><picture><img src="assets/what-if-moon.svg" width="95%" alt="What If the Moon Disappeared? A full Moon over the night sea fades away and the Milky Way appears. Click to take a look."></picture></summary>
-
-<br>
-
-What if the Moon disappeared tonight? Watch the full video on **[Facebook](https://www.facebook.com/reel/1445105720845117/)**.
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.facebook.com/reel/1892275838478202/"><img src="assets/six-things-2027.svg" width="100%" alt="Six Things Coming in 2027 Click to watch on Facebook."></a><br>Six things are coming in 2027, and each one pushes the next.<br><b><a href="https://www.facebook.com/reel/1892275838478202/">Watch on Facebook</a></b></td>
+<td width="50%" align="center" valign="top"><a href="https://www.facebook.com/reel/1711712207316358/"><img src="assets/neglected-fish.svg" width="100%" alt="The Most Neglected Fish Click to watch on Facebook."></a><br>What is the most neglected fish in the world?<br><b><a href="https://www.facebook.com/reel/1711712207316358/">Watch on Facebook</a></b></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.facebook.com/reel/1033164229387784/"><img src="assets/about-2027.svg" width="100%" alt="Everyone Is Talking About 2027 Click to watch on Facebook."></a><br>Is something really coming in 2027?<br><b><a href="https://www.facebook.com/reel/1033164229387784/">Watch on Facebook</a></b></td>
+<td width="50%" align="center" valign="top"><a href="https://www.facebook.com/reel/1186194294000377/"><img src="assets/universe-space.svg" width="100%" alt="I Left the Universe Click to watch on Facebook."></a><br>What if you could leave the universe?<br><b><a href="https://www.facebook.com/reel/1186194294000377/">Watch on Facebook</a></b></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.facebook.com/reel/1546777197318003/"><img src="assets/what-if-sunlight.svg" width="100%" alt="What If the Sunlight Stopped? Click to watch on Facebook."></a><br>What if the sunlight stopped tomorrow?<br><b><a href="https://www.facebook.com/reel/1546777197318003/">Watch on Facebook</a></b></td>
+<td width="50%" align="center" valign="top"><a href="https://www.facebook.com/reel/1445105720845117/"><img src="assets/what-if-moon.svg" width="100%" alt="What If the Moon Disappeared? Click to watch on Facebook."></a><br>What if the Moon disappeared tonight?<br><b><a href="https://www.facebook.com/reel/1445105720845117/">Watch on Facebook</a></b></td>
+</tr>
+</table>
 
 <br>
 
