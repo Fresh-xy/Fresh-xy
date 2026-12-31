@@ -99,6 +99,32 @@ You are a hunter. You take a job deep in a jungle that isn't on any map. Catch a
 <br>
 
 <details>
+<summary><picture><img src="assets/six-things-2027.svg" width="95%" alt="Six Things Coming in 2027. Six tall stones, numbered one to six, fall one after another, each pushing the next. Click to take a look."></picture></summary>
+
+<br>
+
+Six things are coming in 2027, and each one pushes the next. Watch the full video on **[Facebook](https://www.facebook.com/reel/1892275838478202/)**.
+
+<br>
+
+</details>
+
+<br>
+
+<details>
+<summary><picture><img src="assets/neglected-fish.svg" width="95%" alt="The Most Neglected Fish. A betta swims free with its wide red fins, then the same fish hangs in a small plastic bag. Click to take a look."></picture></summary>
+
+<br>
+
+What is the most neglected fish in the world? Watch the full video on **[Facebook](https://www.facebook.com/reel/1711712207316358/)**.
+
+<br>
+
+</details>
+
+<br>
+
+<details>
 <summary><picture><img src="assets/about-2027.svg" width="95%" alt="Everyone Is Talking About 2027. A huge craft hovers over a city by the river at night, then it is gone and fireworks fill the sky. Click to take a look."></picture></summary>
 
 <br>
